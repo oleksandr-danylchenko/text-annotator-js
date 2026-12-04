@@ -28,10 +28,10 @@
   "devDependencies": {
     "CETEIcean": "^1.9.5",
     "typescript": "^5.9.3",
-    "vite": "^7.3.6"
+    "vite": "^7.3.8"
   },
   "peerDependencies": {
-    "@annotorious/core": "^3.8.10",
+    "@annotorious/core": "^3.10.0",
     "@recogito/text-annotator": "4.3.7"
   }
 }

@@ -30,7 +30,7 @@
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
     "typescript": "^5.9.3",
-    "vite": "^7.3.6",
+    "vite": "^7.3.8",
     "vite-plugin-externalize-deps": "^0.10.0",
     "vite-tsconfig-paths": "^5.1.4"
   },
@@ -45,8 +45,8 @@
     }
   },
   "dependencies": {
-    "@annotorious/core": "^3.8.10",
-    "@annotorious/react": "^3.8.10",
+    "@annotorious/core": "^3.10.0",
+    "@annotorious/react": "^3.10.0",
     "@floating-ui/react": "^0.27.20",
     "@react-aria/live-announcer": "^3.3.4",
     "@recogito/text-annotator-tei": "4.3.7",
