@@ -49,7 +49,7 @@
     "@annotorious/react": "^3.10.0",
     "@floating-ui/react": "^0.27.20",
     "@react-aria/live-announcer": "^3.3.4",
-    "@recogito/text-annotator-tei": "4.3.7",
+    "@recogito/text-annotator-tei": "4.4.0",
     "@soomo/text-annotator": "4.5.1-staging.0",
     "CETEIcean": "^1.9.5",
     "debounce": "^3.0.0",
